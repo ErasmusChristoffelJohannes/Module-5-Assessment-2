@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vehicles for Sale — Auto4Sale Johannesburg</title>
+<meta name="description" content="Browse Auto4Sale's full inventory of inspected sedans, SUVs, hatchbacks, bakkies and more. Filter by body type, view specs and photos, and enquire on any vehicle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="plate">A4S</span> Auto<strong>4</strong>Sale</a>
+    <input type="checkbox" id="navToggle" class="nav-toggle-input">
+    <label for="navToggle" class="nav-toggle">MENU</label>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html" class="active">Vehicles</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">// Current inventory</span>
+    <h1>40+ inspected vehicles. Here are the highlights.</h1>
+    <p>Every car below has passed our 142-point inspection. Prices are final — what you see is what you pay. Tap a body-type tag to filter.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="filter-bar" id="filterBar">
+      <span class="fb-label">Body type:</span>
+
+      <input type="radio" name="filter" id="filter-all" class="filter-input" checked>
+      <label for="filter-all" class="chip">All</label>
+
+      <input type="radio" name="filter" id="filter-sedan" class="filter-input">
+      <label for="filter-sedan" class="chip">Sedan</label>
+
+      <input type="radio" name="filter" id="filter-suv" class="filter-input">
+      <label for="filter-suv" class="chip">SUV</label>
+
+      <input type="radio" name="filter" id="filter-hatchback" class="filter-input">
+      <label for="filter-hatchback" class="chip">Hatchback</label>
+
+      <input type="radio" name="filter" id="filter-pickup" class="filter-input">
+      <label for="filter-pickup" class="chip">Pickup</label>
+
+      <input type="radio" name="filter" id="filter-coupe" class="filter-input">
+      <label for="filter-coupe" class="chip">Coupe</label>
+
+      <input type="radio" name="filter" id="filter-electric" class="filter-input">
+      <label for="filter-electric" class="chip">Electric</label>
+
+      <span class="results-note">8 vehicles in total</span>
+    </div>
+
+    <div class="vehicle-grid" id="vehicleGrid">
+
+      <!-- 1: VW Polo -->
+      <article class="sticker-card" data-category="hatchback" id="vw-polo">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Great Value</span>
+          <img src="./images/VW Polo Comfortline 1.webp" alt="2021 Volkswagen Polo hatchback in white, front three-quarter view">
+        </div>
+        <div class="thumbs">
+          <img src="./images/VW Polo Comfortline 2.webp" alt="Volkswagen Polo interior seats">
+          <img src="./images/VW Polo Comfortline 3.webp" alt="Volkswagen Polo rear view">
+          <img src="./images/VW Polo Comfortline 4.webp" alt="Volkswagen Polo dashboard">
+        </div>
+        <div class="body">
+          <h3>VW Polo Comfortline <span class="price">R 219,900</span></h3>
+          <p class="blurb">Compact, economical, and cheap to run — a favourite for first-time buyers and city commuting.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2021</td></tr>
+            <tr><td>Mileage</td><td>38,500 km</td></tr>
+            <tr><td>Transmission</td><td>Manual</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 1.0 TSI</td></tr>
+            <tr><td>Colour</td><td>Pure White</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2: Toyota Corolla Cross -->
+      <article class="sticker-card" data-category="suv" id="toyota-corolla-cross">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Featured</span>
+          <img src="./images/Toyota Corolla Cross 1.webp" alt="2023 Toyota Corolla Cross SUV in white, front three-quarter view">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Toyota Corolla Cross 2.webp" alt="Toyota Corolla Cross interior dashboard">
+          <img src="./images/Toyota Corolla Cross 3.webp" alt="Toyota Corolla Cross rear view">
+          <img src="./images/Toyota Corolla Cross.webp" alt="Toyota Corolla Cross alloy wheel detail">
+        </div>
+        <div class="body">
+          <h3>Toyota Corolla Cross <span class="price">R 389,900</span></h3>
+          <p class="blurb">GX-R spec, one private owner, full Toyota service history, still under manufacturer plan.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2023</td></tr>
+            <tr><td>Mileage</td><td>12,300 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 1.8 Hybrid</td></tr>
+            <tr><td>Colour</td><td>Silver Metallic</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3: BMW 3 Series -->
+      <article class="sticker-card" data-category="sedan" id="bmw-3-series">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Featured</span>
+          <img src="./images/2020 BMW 3 Series 1.webp" alt="2020 BMW 3 Series sedan in black, side profile">
+        </div>
+        <div class="thumbs">
+          <img src="./images/2020 BMW 3 Series 2.jpg" alt="BMW 3 Series interior cabin">
+          <img src="./images/2020 BMW 3 Series 3.webp" alt="BMW 3 Series dashboard and infotainment">
+          <img src="./images/2020 BMW 3 Series 4.webp" alt="BMW 3 Series engine bay">
+        </div>
+        <div class="body">
+          <h3>BMW 3 Series <span class="price">R 449,500</span></h3>
+          <p class="blurb">320i Sport Line, M-Sport trim, panoramic sunroof, immaculate leather interior.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2020</td></tr>
+            <tr><td>Mileage</td><td>61,200 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 2.0 Turbo</td></tr>
+            <tr><td>Colour</td><td>Jet Black</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4: Ford Ranger -->
+      <article class="sticker-card" data-category="pickup" id="ford-ranger">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Featured</span>
+          <img src="./images/Ford Ranger 1.jpg" alt="2022 Ford Ranger double cab pickup in grey">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Ford Ranger 2.webp" alt="Ford Ranger load bed">
+          <img src="./images/Ford Ranger 3.jpg" alt="Ford Ranger cabin interior">
+          <img src="./images/Ford Ranger 4.avif" alt="Ford Ranger on gravel road">
+        </div>
+        <div class="body">
+          <h3>Ford Ranger <span class="price">R 549,000</span></h3>
+          <p class="blurb">Double Cab XLT 4x2 with canopy and tow bar fitted — ready for work or weekends away.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2022</td></tr>
+            <tr><td>Mileage</td><td>45,000 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Diesel · 2.0 Bi-Turbo</td></tr>
+            <tr><td>Colour</td><td>Meteor Grey</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5: Nissan Leaf -->
+      <article class="sticker-card" data-category="electric" id="nissan-leaf">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Electric</span>
+          <img src="./images/Nissan Leaf 1.jpg" alt="2022 Nissan Leaf electric hatchback in blue">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Nissan Leaf 2.webp" alt="Nissan Leaf charging port detail">
+          <img src="./images/Nissan Leaf 3.webp" alt="Nissan Leaf interior and digital display">
+          <img src="./images/Nissan Leaf 4.webp" alt="Nissan Leaf rear view">
+        </div>
+        <div class="body">
+          <h3>Nissan Leaf <span class="price">R 429,900</span></h3>
+          <p class="blurb">Zero tailpipe emissions, ~270 km real-world range, home wallbox charger included.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2022</td></tr>
+            <tr><td>Mileage</td><td>18,900 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Electric · 40kWh</td></tr>
+            <tr><td>Colour</td><td>Deep Blue</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6: Mercedes C-Class Coupe -->
+      <article class="sticker-card" data-category="coupe" id="mercedes-c-class">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">Price Drop</span>
+          <img src="./images/Mercedes C-Class Coupe 1.avif" alt="2019 Mercedes-Benz C-Class coupe in silver">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Mercedes C-Class Coupe 2.webp" alt="Mercedes C-Class coupe interior">
+          <img src="./images/Mercedes C-Class Coupe 3.webp" alt="Mercedes C-Class alloy wheel">
+          <img src="./images/Mercedes C-Class Coupe 4.avif" alt="Mercedes C-Class rear view">
+        </div>
+        <div class="body">
+          <h3>Mercedes-Benz C-Class <span class="price">R 519,900</span></h3>
+          <p class="blurb">C200 Coupe AMG Line, was R549,900 — reduced for quick sale. Head-up display, 360° camera.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2019</td></tr>
+            <tr><td>Mileage</td><td>72,400 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 2.0 Turbo</td></tr>
+            <tr><td>Colour</td><td>Iridium Silver</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7: Hyundai Creta -->
+      <article class="sticker-card" data-category="suv" id="hyundai-creta">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge">New Arrival</span>
+          <img src="./images/Hyundai Creta 1.avif" alt="2023 Hyundai Creta SUV in orange">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Hyundai Creta 2.jpg" alt="Hyundai Creta dashboard">
+          <img src="./images/Hyundai Creta 3.webp" alt="Hyundai Creta boot space">
+          <img src="./images/Hyundai Creta 4.webp" alt="Hyundai Creta front grille">
+        </div>
+        <div class="body">
+          <h3>Hyundai Creta <span class="price">R 359,900</span></h3>
+          <p class="blurb">Executive spec, panoramic sunroof, still has 3 years of manufacturer warranty remaining.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2023</td></tr>
+            <tr><td>Mileage</td><td>9,800 km</td></tr>
+            <tr><td>Transmission</td><td>Automatic</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 1.5</td></tr>
+            <tr><td>Colour</td><td>Phantom Black</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Enquire</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8: Suzuki Swift (SOLD example) -->
+      <article class="sticker-card" data-category="hatchback" id="suzuki-swift">
+        <div class="perf"></div>
+        <div class="media">
+          <span class="badge tag-sold">Sold</span>
+          <img src="./images/Suzuki Swift 1.webp" alt="2022 Suzuki Swift hatchback in red">
+        </div>
+        <div class="thumbs">
+          <img src="./images/Suzuki Swift 2.webp" alt="Suzuki Swift interior">
+          <img src="./images/Suzuki Swift 3.webp" alt="Suzuki Swift rear view">
+          <img src="./images/Suzuki Swift 4.webp" alt="Suzuki Swift dashboard">
+        </div>
+        <div class="body">
+          <h3>Suzuki Swift <span class="price">R 189,900</span></h3>
+          <p class="blurb">This one found a home last week — similar Swifts land on the floor most months. Ask us to notify you.</p>
+          <table class="spec-table">
+            <tr><td>Year</td><td>2022</td></tr>
+            <tr><td>Mileage</td><td>27,600 km</td></tr>
+            <tr><td>Transmission</td><td>Manual</td></tr>
+            <tr><td>Fuel / Engine</td><td>Petrol · 1.2</td></tr>
+            <tr><td>Colour</td><td>Burning Red</td></tr>
+          </table>
+          <div class="card-ctas">
+            <a href="contact.html#contact-form" class="btn btn-amber">Notify me</a>
+            <a href="tel:0114427790" class="btn btn-outline" style="border-color:var(--ink);color:var(--ink);">Call</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Can't find the right fit?</h2>
+  <p>We turn over new stock every week and can source specific makes and models on request.</p>
+  <a href="contact.html" class="btn btn-dark">Request a vehicle</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Auto4Sale</h4>
+        <p>142-point inspected cars, one fair price, straight talk. Johannesburg's marketplace for buyers who hate the games.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="vehicles.html">Vehicles for sale</a></p>
+        <p><a href="contact.html">Contact us</a></p>
+      </div>
+      <div>
+        <h4>Visit us</h4>
+        <p>14 Rustenburg Road, Booysens<br>Johannesburg, 2091</p>
+        <p>011 442 7790<br>hello@auto4sale.co.za</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Auto4Sale (Pty) Ltd. All rights reserved.</span>
+      <span>Reg. No. 2007/104213/07</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

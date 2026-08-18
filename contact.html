@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Auto4Sale Johannesburg</title>
+<meta name="description" content="Get in touch with Auto4Sale. Visit our Booysens showroom, call or email us, or send an enquiry about a vehicle using our contact form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="plate">A4S</span> Auto<strong>4</strong>Sale</a>
+    <input type="checkbox" id="navToggle" class="nav-toggle-input">
+    <label for="navToggle" class="nav-toggle">MENU</label>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vehicles.html">Vehicles</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">// Talk to a human, not a call centre</span>
+    <h1>Get in touch</h1>
+    <p>Questions about a specific vehicle, finance, trade-ins, or just want to book a test drive? Reach us any of the ways below, or send the form and we'll reply within one business day.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+
+    <!-- CONTACT DETAILS -->
+    <div>
+      <div class="contact-card">
+        <h3>Showroom &amp; workshop</h3>
+        <div class="contact-line"><span class="k">Addr</span><span>14 Rustenburg Road, Booysens, Johannesburg, 2091</span></div>
+        <div class="contact-line"><span class="k">Tel</span><span><a href="tel:0114427790">011 442 7790</a></span></div>
+        <div class="contact-line"><span class="k">Cell</span><span><a href="tel:0821234567">082 123 4567</a> (WhatsApp)</span></div>
+        <div class="contact-line"><span class="k">Mail</span><span><a href="mailto:hello@auto4sale.co.za">hello@auto4sale.co.za</a></span></div>
+        <div class="contact-line"><span class="k">Sales</span><span><a href="mailto:sales@auto4sale.co.za">sales@auto4sale.co.za</a></span></div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Opening hours</h3>
+        <table class="hours-table">
+          <tr><td>Monday – Friday</td><td>08:00 – 17:30</td></tr>
+          <tr><td>Saturday</td><td>08:30 – 14:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+          <tr><td>Public holidays</td><td>Closed</td></tr>
+        </table>
+      </div>
+
+      <div class="map-plate">
+        MAP · 14 RUSTENBURG RD, BOOYSENS<br>
+        JOHANNESBURG · 2091<br>
+        — 5 MIN FROM M1 SOUTH —
+      </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div>
+      <form class="contact-form" id="contact-form" action="mailto:hello@auto4sale.co.za" method="post" enctype="text/plain">
+        <h3 style="color:var(--green);margin-bottom:18px;">Send us an enquiry</h3>
+
+        <div class="form-row two">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="Full name" placeholder="Thabo Nkosi" autocomplete="name" required minlength="2">
+            <span class="hint">Please enter your name.</span>
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="Phone" placeholder="082 123 4567" autocomplete="tel" required pattern="[0-9()+\-\s]{7,}">
+            <span class="hint">Please enter a valid phone number.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="Email" placeholder="you@example.com" autocomplete="email" required>
+          <span class="hint">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-row">
+          <label for="vehicle">Which vehicle are you interested in?</label>
+          <select id="vehicle" name="Vehicle">
+            <option value="General enquiry">General enquiry</option>
+            <option value="VW Polo Comfortline 2021">VW Polo Comfortline (2021)</option>
+            <option value="Toyota Corolla Cross 2023">Toyota Corolla Cross (2023)</option>
+            <option value="BMW 3 Series 2020">BMW 3 Series (2020)</option>
+            <option value="Ford Ranger 2022">Ford Ranger (2022)</option>
+            <option value="Nissan Leaf 2022">Nissan Leaf (2022)</option>
+            <option value="Mercedes-Benz C-Class 2019">Mercedes-Benz C-Class (2019)</option>
+            <option value="Hyundai Creta 2023">Hyundai Creta (2023)</option>
+            <option value="Similar to Suzuki Swift">Notify me — similar to Suzuki Swift</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="Message" placeholder="Tell us what you're looking for, or ask a question about a specific vehicle..." required minlength="5"></textarea>
+          <span class="hint">Please enter a short message.</span>
+        </div>
+
+        <button type="submit" class="btn btn-amber" style="width:100%;justify-content:center;">Send enquiry</button>
+
+        <div class="form-note">This opens your email app with the message pre-filled to hello@auto4sale.co.za — just hit send there.</div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Auto4Sale</h4>
+        <p>142-point inspected cars, one fair price, straight talk. Johannesburg's marketplace for buyers who hate the games.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="vehicles.html">Vehicles for sale</a></p>
+        <p><a href="contact.html">Contact us</a></p>
+      </div>
+      <div>
+        <h4>Visit us</h4>
+        <p>14 Rustenburg Road, Booysens<br>Johannesburg, 2091</p>
+        <p>011 442 7790<br>hello@auto4sale.co.za</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Auto4Sale (Pty) Ltd. All rights reserved.</span>
+      <span>Reg. No. 2007/104213/07</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
